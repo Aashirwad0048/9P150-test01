@@ -1,0 +1,18 @@
+sayHello();
+function sayHello() {
+  console.log("Hello");
+}
+sayHi();
+var sayHi = function () {
+  console.log("Hi");
+};
+
+Output:
+for sayHello() it will be fine and show ->
+
+Hello
+
+and for sayHi it will throw error because its an expression function where we declare the function as an object in a variable 
+if we consider to call it above that means we calling the variable which does not have any value rather than undefined but since its a function it will try
+to find the calling area (basically above line of code of sayHi()) but function assigned below so error will throw
+

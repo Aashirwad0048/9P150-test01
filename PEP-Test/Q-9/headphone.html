@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Headphone</title>
+    <style>
+        #image-container{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 400px;
+            overflow: hidden;
+        }
+        img{
+            height: 100%;
+            width: auto;
+        }
+        body{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .card{
+            border-radius: 25px;
+            box-shadow: 5px 5px 15px 5px #888888;
+            padding: 30px 30px;
+            position: relative;
+        }
+        .btn{
+            padding: 15px 0px;
+            border-radius: 10px;
+            border-width: 0;
+            font-size: large;
+        }
+        .btn:hover{
+            background-color: gray;
+            transition: 500ms;
+        }
+        .btn1{
+            background-color: black;
+            color: aliceblue;
+        }
+        .btn1:hover{
+            background-color: rgb(223, 51, 38);
+            transition: 500ms;
+        }
+        #button-align{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            column-gap: 15px;
+        }
+        #sale{
+            position: absolute;
+            right: 30px;
+            top: 20px;
+            background-color: red;
+            color: aliceblue;
+            padding: 3px 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div id="sale">Sale</div>
+        <div id="image-container">
+            <img src="headphone.avif" alt="headphone">
+        </div>
+        <h1>Wireless Headphone</h1>
+        <p>High quality wireless headphone with noise cancellation</p>
+        <h2>₹2,999</h2>
+        <div id="button-align">
+            <button class="btn">Add to cart</button>
+            <button class="btn btn1">Buy Now</button>
+        </div>
+    </div>
+</body>
+</html>

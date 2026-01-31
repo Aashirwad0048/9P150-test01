@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main-heading{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="heading"></h1>
+    <script>
+        var heading = document.getElementById("heading")
+        heading.style.color='red'
+        heading.textContent="Welcome to JavaScript DOM Manipulation"
+        heading.style.backgroundColor = 'orange'
+        heading.style.display = "flex"
+        heading.style.flexDirection = "column"
+        heading.style.alignItems = "center"
+        heading.classList.add('main-heading')
+    </script>
+</body>
+</html>

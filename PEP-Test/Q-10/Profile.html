@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profo</title>
+  <style>
+    body {
+      display: flex;              
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: gray;
+    }
+    .card {
+      border: 1px solid white;
+      border-radius: 20px;
+      width: 280px;
+      text-align: center;
+      padding: 15px;
+      background: white;
+    }
+    .card img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+    }
+    .info {
+      display: grid;              
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 15px 0;
+    }
+    .btn {
+      display: inline-block;
+      padding: 8px 16px;
+      background: blue;
+      color: aliceblue;
+      border-radius: 4px;
+      text-decoration: none;
+    }
+    .card:hover { background: whitesmoke }
+    .btn:hover { background: darkblue }
+    @media screen and (max-width: 600px) {
+      .info {
+        grid-template-columns: 1fr; 
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="profile.jpg" alt="Profile">
+    <h2>Proflie_Name</h2>
+    <p>A short bio or description will be visible from here.</p>
+    <div class="info">
+      <div><strong>10</strong><br>Posts</div>
+      <div><strong>200</strong><br>Followers</div>
+      <div><strong>50</strong><br>Following</div>
+    </div>
+    <a href="#" class="btn">Follow</a>
+  </div>
+</body>
+</html>

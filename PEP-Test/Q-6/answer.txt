@@ -1,0 +1,33 @@
+console.log(a);
+console.log(b);
+var a = 10;
+let b = 20;
+function test() {
+  console.log(c);
+  var c = 30;
+}
+test();
+//Output:
+undefined
+error for b
+and undefined for c as well
+
+
+Explanation:
+1) In the case of a which is a var variable is a global and function-scope which is why due to hoisted 
+2) Whereas in (let b) which is a block scoped variable which also gets hoisted but due to being a block-hoisted it goes in dead-zone thats why error occurs
+3) Similar case in the function you can call it from upper and lower does not matter until it is an expression function (variable declaration can couse undefined hence error will throw)
+
+here the line 2 console.log(b) is causing the trouble for an error
+
+here is the correct version
+
+var a = 10;
+console.log(a);
+let b = 20;
+console.log(b);
+function test() {
+  var c = 30;
+ console.log(c);
+}
+test();
